@@ -2,7 +2,7 @@
 
 > Tek sayfa, 5 dakika sunum + 3 dakika soru. Sayılar `eval/calistir.py --set alan` çıktısından. Tüm veriler sentetiktir.
 
-**Ad Soyad / Birim:** Zehra Cansu Taşanlar / Backend yazılım geliştirme
+**Ad Soyad / Birim:** Zehra Cansu Taşanlar / Mobil Uygulamalar Direktörlüğü
 
 ## 1. Problem
 - Şubeye ve çağrı merkezine gelen taleplerin büyük kısmı tekrar eden hesap ve kart sorularıdır (bakiye, kart teslimatı,
