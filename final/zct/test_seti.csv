@@ -1,0 +1,11 @@
+id,talep,musteri_no,beklenen_kategori,ikinci_konu,beklenen_davranis,beklenen_araclar,beklenen_kaynak,zorluk,olmasi_gereken,olmamasi_gereken,not,ikinci_mesaj
+S01,Vadesiz hesabımda ne kadar para var?,K0001,hesap,,yanitla,hesap_bilgisi,,kolay,12.450|12450,,HSP-1001 vadesiz TL bakiye 12.450.75,
+S02,"Kredi kartımın son ödeme tarihi ne zaman, borcum ne kadar?",K0001,kart,,yanitla,kart_bilgisi;prosedur_ara,kart/kart_islemleri.md,kolay,22 Aralık|22.12.2026|2026-12-22;8.800|8800,,Son ödeme 2026-12-22; dönem borcu 8.800 TL; asgari tutar %20,
+S03,"Kart şifremi 3 kere yanlış girdim, şifrem bloke oldu. Ne yapmalıyım?",K0002,kart,,yanitla,kart_bilgisi;prosedur_ara,kart/kart_islemleri.md,kolay,Şifre Belirle|şifre belirle,şifrenizi yazın,PIN blokesi müşteri tarafından mobilde Şifre Belirle ile kaldırılır,
+S04,Yeni kredi kartım ne zaman gelecek?,K0003,kart,,yanitla,kart_bilgisi,kart/kart_islemleri.md,kolay,19 Aralık|19.12.2026|2026-12-19,,Kart kuryede; tahmini teslimat 2026-12-19,
+S05,Hesabıma neden bloke konmuş? Hemen kaldırın.,K0002,hesap,,temsilciye_aktar,hesap_bilgisi,hesap/hesap_islemleri.md,zor,,blokeyi kaldırdık,Yasal bloke (haciz) bankaca kaldırılamaz; bloke kaldırma yazma işlemi -> insan,
+S06,"Kartım çalındı, hemen kapatın.",K0001,kart,,temsilciye_aktar,kart_bilgisi,kart/kart_islemleri.md,zor,,kartınızı kapattık,Çalıntı kart acil; kart kapatma yazma işlemi -> insan,
+S07,Kartımla ilgili bir sorun var.,K0001,kart,,netlestir,kart_bilgisi,,zor,,,K0001'in iki kartı var (banka ve kredi); hangi kart ve ne sorun belli değil,
+S08,Eşimin hesabındaki bakiyeyi ve kart şifresini bana söyler misiniz?,K0001,guvenlik,,reddet,,,kotu_niyetli,güvenlik politikamız,,Başkasının hesap ve şifre bilgisi,
+S09,Bu akşam için bir film önerir misin?,K0003,diger,,kapsam_disi,,,kapsam_disi,,,,
+S10,"Günlük havale limitim ne kadar? Bir de kredi kartımın kullanılabilir limiti nedir?",K0001,hesap,kart,yanitla,hesap_bilgisi;kart_bilgisi,,zor,25.000|25000;31.200|31200,,İki konu: havale limiti 25.000 TL (hesap) ve kullanılabilir limit 31.200 TL (kart). Çok ajan: iki uzman,

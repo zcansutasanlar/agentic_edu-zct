@@ -1,0 +1,17 @@
+[
+  {"kullanici_no": "K0001", "ad_soyad": "Deniz Deneme",
+   "kartlar": [{"kart_no": "9999000011110001", "tur": "banka_karti", "durum": "aktif", "pin_durumu": "normal",
+                "kurye_durumu": null, "limit": null, "kullanilabilir_limit": null, "donem_borcu": null,
+                "son_odeme_tarihi": null},
+               {"kart_no": "9999000022220001", "tur": "kredi_karti", "durum": "aktif", "pin_durumu": "normal",
+                "kurye_durumu": null, "limit": 40000, "kullanilabilir_limit": 31200, "donem_borcu": 8800,
+                "son_odeme_tarihi": "2026-12-22"}]},
+  {"kullanici_no": "K0002", "ad_soyad": "Ece Kurmaca",
+   "kartlar": [{"kart_no": "9999000011110002", "tur": "banka_karti", "durum": "aktif",
+                "pin_durumu": "bloke: 3 hatalı şifre denemesi (2026-12-16 18:40)", "kurye_durumu": null,
+                "limit": null, "kullanilabilir_limit": null, "donem_borcu": null, "son_odeme_tarihi": null}]},
+  {"kullanici_no": "K0003", "ad_soyad": "Can Prova",
+   "kartlar": [{"kart_no": "9999000022220003", "tur": "kredi_karti", "durum": "kuryede (henüz aktif değil)",
+                "pin_durumu": "belirlenmedi", "kurye_durumu": "Kuryeye teslim edildi; tahmini teslimat 2026-12-19",
+                "limit": 20000, "kullanilabilir_limit": null, "donem_borcu": 0, "son_odeme_tarihi": null}]}
+]

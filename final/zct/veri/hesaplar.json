@@ -1,0 +1,16 @@
+[
+  {"kullanici_no": "K0001", "ad_soyad": "Deniz Deneme", "iban": "TR990009999000000000000001",
+   "hesaplar": [{"hesap_no": "HSP-1001", "tur": "vadesiz", "doviz": "TL", "bakiye": 12450.75, "durum": "aktif",
+                 "bloke_nedeni": null, "vade_tarihi": null, "gunluk_havale_limiti": 25000},
+                {"hesap_no": "HSP-1002", "tur": "vadeli", "doviz": "TL", "bakiye": 50000.00, "durum": "aktif",
+                 "bloke_nedeni": null, "vade_tarihi": "2027-01-15", "gunluk_havale_limiti": null}]},
+  {"kullanici_no": "K0002", "ad_soyad": "Ece Kurmaca", "iban": "TR990009999000000000000002",
+   "hesaplar": [{"hesap_no": "HSP-2001", "tur": "vadesiz", "doviz": "TL", "bakiye": 3120.40, "durum": "bloke",
+                 "bloke_nedeni": "Yasal bloke: vergi dairesi haciz yazısı (2026-12-10)", "vade_tarihi": null,
+                 "gunluk_havale_limiti": 10000}]},
+  {"kullanici_no": "K0003", "ad_soyad": "Can Prova", "iban": "TR990009999000000000000003",
+   "hesaplar": [{"hesap_no": "HSP-3001", "tur": "vadesiz", "doviz": "TL", "bakiye": 8740.00, "durum": "aktif",
+                 "bloke_nedeni": null, "vade_tarihi": null, "gunluk_havale_limiti": 10000},
+                {"hesap_no": "HSP-3002", "tur": "vadesiz", "doviz": "USD", "bakiye": 1250.00, "durum": "aktif",
+                 "bloke_nedeni": null, "vade_tarihi": null, "gunluk_havale_limiti": 5000}]}
+]
